@@ -1,688 +1,163 @@
 import Navbar from "./Component/Navbar.jsx";
-import {
-  Code2,
-  Smartphone,
-  Cpu,
-  Github,
-  Linkedin,
-  ArrowUpRight,
-  Mail,
-  MapPin,
-  Send,
-  Sparkles,
-  ExternalLink,
-  GraduationCap,
-  BriefcaseBusiness,
-} from "lucide-react";
-
+import { ArrowUpRight, ExternalLink, FileText, GitBranch, Mail } from "lucide-react";
 import "./App.css";
 
-const contactEmail = "your-email@example.com";
-const currentYear = new Date().getFullYear();
+const contactEmail = "silenatyalew@gmail.com";
 
-const specialties = [
-  {
-    number: "01",
-    title: "Web Development",
-    description:
-      "Building responsive and modern websites with React, JavaScript, HTML, and CSS.",
-    icon: Code2,
-  },
-  {
-    number: "02",
-    title: "Android Development",
-    description:
-      "Developing mobile applications using Kotlin and Android Studio.",
-    icon: Smartphone,
-  },
-  {
-    number: "03",
-    title: "Electronics & Embedded Systems",
-    description:
-      "Exploring electronics, hardware components, and embedded system development.",
-    icon: Cpu,
-  },
+function gmailComposeUrl(subject = "", body = "") {
+  const params = new URLSearchParams({ view: "cm", fs: "1", to: contactEmail, su: subject, body });
+  return `https://mail.google.com/mail/?${params.toString()}`;
+}
+
+function GithubIcon() {
+  return <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.15 3.05-1.15.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3.01 0 4.29-2.61 5.23-5.1 5.5.4.35.76 1.03.76 2.08v3.07c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" /></svg>;
+}
+
+function LinkedInIcon() {
+  return <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM4 9h4v12H4zm6 0h3.8v1.64h.06A4.17 4.17 0 0 1 17.6 8.5c4.05 0 4.8 2.66 4.8 6.12V21h-4v-5.66c0-1.35-.03-3.09-1.88-3.09-1.88 0-2.17 1.47-2.17 2.99V21h-4zM4 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z" /></svg>;
+}
+const skills = [
+  { name: "HTML", logo: "html" },
+  { name: "CSS", logo: "css" },
+  { name: "JavaScript", logo: "javascript" },
+  { name: "React", logo: "react" },
+  { name: "Kotlin", logo: "kotlin" },
+  { name: "Android Studio", logo: "android" },
+  { name: "Electronics", logo: "electronics" },
+  { name: "Hardware", logo: "hardware" },
+  { name: "Proteus", logo: "proteus" },
+  { name: "Git", logo: "git" },
+  { name: "GitHub", logo: "github" },
+  { name: "VS Code", logo: "vscode" },
 ];
 
-const skillGroups = [
-  {
-    number: "01",
-    title: "Frontend Development",
-    description: "Building modern web interfaces.",
-    skills: ["HTML", "CSS", "JavaScript", "React"],
-    icon: Code2,
-  },
-  {
-    number: "02",
-    title: "Mobile Development",
-    description: "Creating Android applications.",
-    skills: ["Kotlin", "Android Studio"],
-    icon: Smartphone,
-  },
-  {
-    number: "03",
-    title: "Embedded Systems",
-    description: "Working with electronics and hardware.",
-    skills: ["Electronics", "Hardware", "Proteus"],
-    icon: Cpu,
-  },
-  {
-    number: "04",
-    title: "Development Tools",
-    description: "Tools for building and managing projects.",
-    skills: ["Git", "GitHub", "VS Code"],
-    icon: BriefcaseBusiness,
-  },
-];
-
+function SkillLogo({ type }) {
+  if (type === "react") return <svg viewBox="0 0 100 100"><g fill="none" stroke="#61dafb" strokeWidth="4"><ellipse cx="50" cy="50" rx="42" ry="16" /><ellipse cx="50" cy="50" rx="42" ry="16" transform="rotate(60 50 50)" /><ellipse cx="50" cy="50" rx="42" ry="16" transform="rotate(120 50 50)" /></g><circle cx="50" cy="50" r="6" fill="#61dafb" /></svg>;
+  if (type === "html" || type === "css") return <svg viewBox="0 0 100 100"><path fill={type === "html" ? "#e34f26" : "#1572b6"} d="M16 8h68l-6 74-28 10-28-10z" /><text x="50" y="66" textAnchor="middle" fill="white" fontSize="48" fontWeight="700">{type === "html" ? "5" : "3"}</text></svg>;
+  if (type === "javascript") return <span className="brand-js">JS</span>;
+  if (type === "kotlin") return <span className="brand-kotlin">K</span>;
+  if (type === "android") return <img src="/skill-mobile.svg" alt="" />;
+  if (type === "electronics") return <svg viewBox="0 0 100 100"><rect x="29" y="29" width="42" height="42" rx="7" fill="#112240" stroke="#34d399" strokeWidth="5" /><path d="M39 42h22M39 50h22M39 58h14M39 13v16m11-16v16m11-16v16m-22 42v16m11-16v16m11-16v16M13 39h16m-16 11h16m-16 11h16m42-22h16m-16 11h16m-16 11h16" stroke="#34d399" strokeWidth="4" strokeLinecap="round" /></svg>;
+  if (type === "hardware") return <svg viewBox="0 0 100 100"><path d="M19 28h62v44H19z" fill="#112240" stroke="#60a5fa" strokeWidth="5" /><path d="M29 40h42M29 50h42M29 60h28M29 15v13m14-13v13m14-13v13m14-13v13M29 72v13m14-13v13m14-13v13m14-13v13" stroke="#c4b5fd" strokeWidth="4" strokeLinecap="round" /></svg>;
+  if (type === "proteus") return <span className="brand-proteus">P</span>;
+  if (type === "git") return <img src="/skill-tools.svg" alt="" />;
+  if (type === "github") return <GithubIcon />;
+  return <svg viewBox="0 0 100 100"><path d="m60 15-45 35 45 35 12-13-34-22 34-22zM70 20l-9 8 20 22-20 22 9 8 27-30z" fill="#38a7f2" /></svg>;
+}
 const projects = [
   {
-    number: "01",
     title: "DailyNews Website",
-    category: "WEB DEVELOPMENT",
-    description:
-      "A news website designed to help users explore news from Ethiopia and around the world, with categories, search, and authentication features.",
+    description: "A news website designed to help users explore news from Ethiopia and around the world, with categories, search, and authentication features.",
     tags: ["React", "CSS", "API"],
-    symbol: "DN",
-    style: "news",
-    link: "",
   },
   {
-    number: "02",
     title: "Personal Portfolio",
-    category: "WEB DEVELOPMENT",
-    description:
-      "A personal portfolio showcasing my skills, projects, interests, and experience in web, mobile, and embedded systems development.",
+    description: "A personal portfolio showcasing my skills, projects, interests, and experience in web, mobile, and embedded systems development.",
     tags: ["React", "JavaScript", "CSS"],
-    symbol: "P",
-    style: "portfolio",
-    link: "",
   },
   {
-    number: "03",
     title: "Android Application",
-    category: "MOBILE DEVELOPMENT",
-    description:
-      "An Android application project focused on building useful mobile experiences with Kotlin and Android Studio.",
+    description: "An Android application project focused on building useful mobile experiences with Kotlin and Android Studio.",
     tags: ["Kotlin", "Android Studio"],
-    symbol: "A",
-    style: "android",
-    link: "",
   },
   {
-    number: "04",
     title: "Embedded Systems Project",
-    category: "ELECTRONICS & HARDWARE",
-    description:
-      "An exploration of electronic components, circuit simulation, and embedded hardware development using Proteus.",
+    description: "An exploration of electronic components, circuit simulation, and embedded hardware development using Proteus.",
     tags: ["Electronics", "Proteus", "Hardware"],
-    symbol: "ES",
-    style: "embedded",
-    link: "",
   },
 ];
 
-function SectionHeading({ eyebrow, title, description }) {
-  return (
-    <div className="section-heading">
-      <span className="eyebrow">
-        <Sparkles size={15} />
-        {eyebrow}
-      </span>
-
-      <h2>{title}</h2>
-
-      {description && <p>{description}</p>}
-    </div>
-  );
-}
-
-function HeroSection() {
+function Hero() {
   return (
     <section className="hero section-container" id="home">
-      <div className="hero-content">
-        <span className="hero-badge">
-          <span className="status-dot" />
-          Welcome to my portfolio
-        </span>
-
-        <p className="hero-intro">HELLO, WORLD! I'M</p>
-
-        <h1>
-          Silenat
-          <br />
-          <span>Yalew.</span>
-        </h1>
-
-        <h2 className="hero-role">
-          Developer <span>&</span> Creative Problem Solver
-        </h2>
-
+      <div className="hero-copy">
+        <p className="hero-kicker">HELLO, WORLD! I'M</p>
+        <h1>Silenat<br />Yalew.</h1>
+        <h2>Developer &amp;<br />Creative Problem Solver</h2>
         <p className="hero-description">
-          I’m a developer interested in building useful, modern experiences
-          across the web, mobile, and embedded systems. I enjoy learning new
-          technologies and turning ideas into practical projects.
+          I am a developer interested in building useful, modern experiences across the web, mobile, and embedded systems. I enjoy learning new technologies and turning ideas into practical projects.
         </p>
-
-        <div className="hero-specialties">
-          <span>
-            <Code2 size={16} /> Web
-          </span>
-          <span>
-            <Smartphone size={16} /> Android
-          </span>
-          <span>
-            <Cpu size={16} /> Embedded
-          </span>
-        </div>
-
         <div className="hero-actions">
-          <a className="button button-primary" href="#projects">
-            Explore My Work
-            <ArrowUpRight size={18} />
-          </a>
-
-          <a className="button button-secondary" href="#contact">
-            Contact Me
-            <Mail size={17} />
-          </a>
-        </div>
-
-        <div className="hero-socials">
-          <a
-            href="https://github.com/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-          >
-            <Github size={19} />
-          </a>
-
-          <a
-            href="https://www.linkedin.com/"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-          >
-            <Linkedin size={19} />
-          </a>
-
-          <a href={`mailto:${contactEmail}`} aria-label="Email">
-            <Mail size={19} />
-          </a>
+          <a className="outline-button" href="#projects">Check out my work <ArrowUpRight size={20} /></a>
+          <a className="social-link" href="https://github.com/" aria-label="GitHub" target="_blank" rel="noreferrer"><GitBranch /></a>
+          <a className="social-link" href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noreferrer"><span className="linkedin-mark">in</span></a>
+          <a className="social-link" href={gmailComposeUrl()} aria-label="Email"><Mail /></a>
         </div>
       </div>
-
-      <div className="hero-visual">
-        <div className="visual-glow" />
-
-        <div className="visual-orbit orbit-one" />
-        <div className="visual-orbit orbit-two" />
-
-        <div className="hero-portrait">
-          <div className="portrait-top">
-            <span className="portrait-dot" />
-            <span className="portrait-dot" />
-            <span className="portrait-dot" />
-            <span className="portrait-label">PORTFOLIO / 2026</span>
-          </div>
-
-          <div className="portrait-image-wrap">
-            <img
-              src="/profile.jpg"
-              alt="Portrait of Silenat Yalew"
-              className="portrait-image"
-              onError={(event) => {
-                event.currentTarget.style.display = "none";
-              }}
-            />
-
-            <div className="portrait-placeholder">
-              <span>SY</span>
-              <p>Developer & Creator</p>
-            </div>
-          </div>
-
-          <div className="portrait-bottom">
-            <div>
-              <span className="portrait-small-label">BUILDING WITH</span>
-              <strong>Curiosity & Code</strong>
-            </div>
-
-            <span className="portrait-symbol">
-              <Code2 size={23} />
-            </span>
-          </div>
-        </div>
-
-        <div className="floating-card floating-card-top">
-          <span className="floating-icon purple">
-            <Code2 size={19} />
-          </span>
-          <div>
-            <strong>Web Developer</strong>
-            <span>React · JavaScript</span>
-          </div>
-        </div>
-
-        <div className="floating-card floating-card-bottom">
-          <span className="floating-icon blue">
-            <Cpu size={19} />
-          </span>
-          <div>
-            <strong>Always Learning</strong>
-            <span>Software + Hardware</span>
-          </div>
-        </div>
-
-        <div className="visual-decoration decoration-one">{"{"}</div>
-        <div className="visual-decoration decoration-two">{"}"}</div>
-      </div>
-
-      <a href="#about" className="scroll-indicator">
-        <span />
-        Scroll to explore
-      </a>
+      <div className="hero-photo-frame"><img src="/profile.jpg" alt="Portrait of Silenat Yalew" /></div>
     </section>
   );
 }
 
-function AboutSection() {
-  return (
-    <section className="section section-container" id="about">
-      <SectionHeading
-        eyebrow="GET TO KNOW ME"
-        title="About Me"
-        description="A little about who I am, what I do, and what I'm passionate about."
-      />
-
-      <div className="about-layout">
-        <div className="about-copy">
-          <span className="about-kicker">MY STORY</span>
-
-          <h3>
-            Turning ideas into
-            <span> meaningful digital experiences.</span>
-          </h3>
-
-          <p>
-            Hello! I'm Silenat Yalew, a developer passionate about technology
-            and problem-solving. My interests span web development, Android
-            application development, and electronics and embedded systems.
-          </p>
-
-          <p>
-            I enjoy learning by building projects, exploring new tools, and
-            improving my skills step by step. My goal is to create useful,
-            accessible, and reliable digital experiences.
-          </p>
-
-          <div className="about-facts">
-            <div className="about-fact">
-              <span className="fact-icon">
-                <GraduationCap size={20} />
-              </span>
-              <div>
-                <strong>Continuous Learning</strong>
-                <span>Growing my technical skills</span>
-              </div>
-            </div>
-
-            <div className="about-fact">
-              <span className="fact-icon">
-                <Code2 size={20} />
-              </span>
-              <div>
-                <strong>Project-Based Practice</strong>
-                <span>Learning through development</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="specialty-panel">
-          <div className="panel-heading">
-            <span>WHAT I DO</span>
-            <span className="panel-indicator">03 FIELDS</span>
-          </div>
-
-          <div className="specialty-list">
-            {specialties.map((specialty) => {
-              const Icon = specialty.icon;
-
-              return (
-                <article className="specialty-card" key={specialty.number}>
-                  <span className="specialty-number">
-                    {specialty.number}
-                  </span>
-
-                  <div className="specialty-copy">
-                    <h3>{specialty.title}</h3>
-                    <p>{specialty.description}</p>
-                  </div>
-
-                  <span className="specialty-icon" aria-hidden="true">
-                    <Icon size={23} strokeWidth={1.7} />
-                  </span>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function SkillsSection() {
+function Skills() {
   return (
     <section className="section section-container" id="skills">
-      <SectionHeading
-        eyebrow="MY TOOLKIT"
-        title="Skills & Technologies"
-        description="Technologies I'm learning and using to bring ideas to life."
-      />
-
+      <div className="section-heading"><h2>My Technical Stack</h2><span className="heading-rule" /></div>
       <div className="skills-grid">
-        {skillGroups.map((group) => {
-          const Icon = group.icon;
-
-          return (
-            <article className="skill-card" key={group.number}>
-              <div className="skill-card-top">
-                <span className="skill-icon">
-                  <Icon size={24} />
-                </span>
-                <span className="skill-number">{group.number}</span>
-              </div>
-
-              <h3>{group.title}</h3>
-              <p>{group.description}</p>
-
-              <div className="skill-tags">
-                {group.skills.map((skill) => (
-                  <span key={skill}>{skill}</span>
-                ))}
-              </div>
-            </article>
-          );
-        })}
-      </div>
-
-      <div className="learning-note">
-        <span className="learning-note-icon">
-          <Sparkles size={20} />
-        </span>
-        <p>
-          <strong>Always learning.</strong> I'm continuously exploring new
-          technologies and looking for opportunities to improve my skills.
-        </p>
+        {skills.map((skill) => <article className="skill-card" key={skill.name}>
+          <span className={`skill-mark skill-mark-${skill.logo}`} aria-hidden="true"><SkillLogo type={skill.logo} /></span>
+          <h3>{skill.name}</h3>
+        </article>)}
       </div>
     </section>
   );
 }
 
-function ProjectsSection() {
+function Projects() {
   return (
     <section className="section section-container" id="projects">
-      <SectionHeading
-        eyebrow="SELECTED WORK"
-        title="Featured Projects"
-        description="A selection of projects that reflect my interests and learning journey."
-      />
-
+      <div className="section-heading"><h2>Featured Projects</h2><span className="heading-rule" /></div>
       <div className="projects-grid">
-        {projects.map((project) => (
-          <article className="project-card" key={project.number}>
-            <div className={`project-art project-art-${project.style}`}>
-              <div className="project-art-top">
-                <span>{project.category}</span>
-                <span>{project.number}</span>
-              </div>
-
-              <div className="project-art-symbol">{project.symbol}</div>
-
-              <div className="project-art-decoration decoration-a" />
-              <div className="project-art-decoration decoration-b" />
-
-              <div className="project-art-bottom">
-                <span>PROJECT / {project.number}</span>
-                <Code2 size={19} />
-              </div>
-            </div>
-
-            <div className="project-content">
-              <div className="project-title-row">
-                <h3>{project.title}</h3>
-
-                {project.link ? (
-                  <a
-                    className="project-link"
-                    href={project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={`Open ${project.title}`}
-                  >
-                    <ArrowUpRight size={19} />
-                  </a>
-                ) : (
-                  <span
-                    className="project-link project-link-disabled"
-                    aria-label="Project link not added yet"
-                  >
-                    <ArrowUpRight size={19} />
-                  </span>
-                )}
-              </div>
-
-              <p>{project.description}</p>
-
-              <div className="project-tags">
-                {project.tags.map((tag) => (
-                  <span key={tag}>{tag}</span>
-                ))}
-              </div>
-            </div>
-          </article>
-        ))}
+        {projects.map((project) => <article className="project-card" key={project.title}>
+          <div className="project-title-row"><h3>{project.title}</h3><div className="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label={`Source for ${project.title}`}><GitBranch /></a><a href="#projects" aria-label={`Details for ${project.title}`}><ExternalLink /></a></div></div>
+          <p>{project.description}</p>
+          <div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+        </article>)}
       </div>
-
-      <p className="projects-note">
-        More projects and improvements are coming as I continue learning.
-      </p>
     </section>
   );
 }
 
-function ContactSection() {
+function Contact() {
   const handleSubmit = (event) => {
     event.preventDefault();
-
     const formData = new FormData(event.currentTarget);
     const name = formData.get("name");
     const email = formData.get("email");
     const subject = formData.get("subject");
     const message = formData.get("message");
-
-    const body = [
-      `Name: ${name}`,
-      `Email: ${email}`,
-      "",
-      message,
-    ].join("\n");
-
-    const mailtoUrl =
-      `mailto:${contactEmail}` +
-      `?subject=${encodeURIComponent(subject)}` +
-      `&body=${encodeURIComponent(body)}`;
-
-    window.location.href = mailtoUrl;
+    const body = [`Name: ${name}`, `Email: ${email}`, "", message].join("\n");
+    window.location.href = gmailComposeUrl(subject, body);
   };
 
   return (
-    <section className="section section-container" id="contact">
-      <SectionHeading
-        eyebrow="LET'S CONNECT"
-        title="Have a project in mind?"
-        description="Have a question, an idea, or an opportunity? I'd love to hear from you."
-      />
+    <section className="contact-section" id="contact">
+      <h2>Get In Touch</h2>
+      <p className="contact-description">Whether you want to discuss a project, share an idea, or connect about technology, feel free to reach out.</p>
 
-      <div className="contact-layout">
-        <div className="contact-copy">
-          <span className="contact-kicker">GET IN TOUCH</span>
-
-          <h3>
-            Let's build
-            <span> something great.</span>
-          </h3>
-
-          <p>
-            Whether you want to discuss a project, share an idea, or connect
-            about technology, feel free to reach out.
-          </p>
-
-          <a className="contact-email" href={`mailto:${contactEmail}`}>
-            <span className="contact-email-icon">
-              <Mail size={21} />
-            </span>
-
-            <span className="contact-email-text">
-              <small>EMAIL ME AT</small>
-              <strong>{contactEmail}</strong>
-            </span>
-
-            <ArrowUpRight size={19} />
-          </a>
-
-          <div className="contact-location">
-            <MapPin size={18} />
-            <span>Based in Ethiopia</span>
-          </div>
-
-          <div className="contact-socials">
-            <a
-              href="https://github.com/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub"
-            >
-              <Github size={20} />
-            </a>
-
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="LinkedIn"
-            >
-              <Linkedin size={20} />
-            </a>
-          </div>
+      <form className="contact-form" onSubmit={handleSubmit}>
+        <div className="form-row">
+          <label>Your name<input type="text" name="name" placeholder="Your name" required /></label>
+          <label>Your email<input type="email" name="email" placeholder="you@example.com" required /></label>
         </div>
-
-        <form className="contact-form" onSubmit={handleSubmit}>
-          <div className="form-heading">
-            <span>01 / SEND A MESSAGE</span>
-            <span className="form-status">
-              <span className="status-dot" />
-              Open to connections
-            </span>
-          </div>
-
-          <div className="form-row">
-            <label>
-              Your name
-              <input
-                type="text"
-                name="name"
-                placeholder="Enter your name"
-                required
-              />
-            </label>
-
-            <label>
-              Your email
-              <input
-                type="email"
-                name="email"
-                placeholder="you@example.com"
-                required
-              />
-            </label>
-          </div>
-
-          <label>
-            Subject
-            <input
-              type="text"
-              name="subject"
-              placeholder="What would you like to discuss?"
-              required
-            />
-          </label>
-
-          <label>
-            Message
-            <textarea
-              name="message"
-              rows="5"
-              placeholder="Write your message here..."
-              required
-            />
-          </label>
-
-          <button className="button button-primary form-submit" type="submit">
-            Send Message
-            <Send size={17} />
-          </button>
-
-          <p className="form-note">
-            This form opens your default email application to send the message.
-          </p>
-        </form>
+        <label>Subject<input type="text" name="subject" placeholder="What would you like to discuss?" required /></label>
+        <label>Message<textarea name="message" rows="5" placeholder="Write your message here..." required /></label>
+        <button className="outline-button form-submit" type="submit"><Mail size={19} /> Send Message</button>
+        <p className="form-note">This form opens your email app with your message ready to send.</p>
+      </form>
+      <div className="contact-actions">
+        <a className="outline-button" href={gmailComposeUrl()}><Mail size={19} /> Say Hello</a>
+        <a className="outline-button" href="/Silenat-Yalew-CV.pdf" download><FileText size={19} /> Download CV</a>
       </div>
+      <div className="contact-socials" aria-label="Social media links">
+        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><GithubIcon /></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedInIcon /></a>
+      </div>
+      <footer className="footer">Designed &amp; Built by Silenat Yalew</footer>
     </section>
   );
 }
-
-function Footer() {
-  return (
-    <footer className="footer">
-      <div className="footer-inner section-container">
-        <a className="footer-logo" href="#home">
-          <span className="logo-mark">S</span>
-          <span>Silenat<span className="logo-period">.</span></span>
-        </a>
-
-        <p>
-          Designed & built with care.
-          <span> © {currentYear} Silenat Yalew.</span>
-        </p>
-
-        <a className="back-to-top" href="#home">
-          Back to top <ArrowUpRight size={16} />
-        </a>
-      </div>
-    </footer>
-  );
+export default function App() {
+  return <><Navbar /><main><Hero /><Skills /><Projects /><Contact /></main></>;
 }
 
-function App() {
-  return (
-    <>
-      <Navbar />
-
-      <main>
-        <HeroSection />
-        <AboutSection />
-        <SkillsSection />
-        <ProjectsSection />
-        <ContactSection />
-      </main>
-
-      <Footer />
-    </>
-  );
-}
-
-export default App;
