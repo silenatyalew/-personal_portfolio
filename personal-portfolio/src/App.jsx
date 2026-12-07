@@ -51,19 +51,9 @@ const projects = [
     tags: ["React", "CSS", "API"],
   },
   {
-    title: "Personal Portfolio",
-    description: "A personal portfolio showcasing my skills, projects, interests, and experience in web, mobile, and embedded systems development.",
-    tags: ["React", "JavaScript", "CSS"],
-  },
-  {
     title: "Android Application",
     description: "An Android application project focused on building useful mobile experiences with Kotlin and Android Studio.",
     tags: ["Kotlin", "Android Studio"],
-  },
-  {
-    title: "Embedded Systems Project",
-    description: "An exploration of electronic components, circuit simulation, and embedded hardware development using Proteus.",
-    tags: ["Electronics", "Proteus", "Hardware"],
   },
 ];
 
@@ -106,13 +96,36 @@ function Skills() {
 function Projects() {
   return (
     <section className="section section-container" id="projects">
-      <div className="section-heading"><h2>Featured Projects</h2><span className="heading-rule" /></div>
+      <div className="section-heading">
+        <p className="section-eyebrow">03 — SELECTED EXPLORATIONS</p>
+        <h2>Featured<span className="text-muted"> Projects.</span></h2>
+        <span className="heading-rule" />
+      </div>
       <div className="projects-grid">
-        {projects.map((project) => <article className="project-card" key={project.title}>
-          <div className="project-title-row"><h3>{project.title}</h3><div className="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label={`Source for ${project.title}`}><GitBranch /></a><a href="#projects" aria-label={`Details for ${project.title}`}><ExternalLink /></a></div></div>
-          <p>{project.description}</p>
-          <div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-        </article>)}
+        {projects.map((project) => (
+          <article
+            className="project-card"
+            key={project.title}
+            onMouseMove={(e) => {
+              const card = e.currentTarget;
+              const rect = card.getBoundingClientRect();
+              const x = e.clientX - rect.left;
+              const y = e.clientY - rect.top;
+              const rotY = ((x / rect.width) - 0.5) * 20;
+              const rotX = (0.5 - (y / rect.height)) * 20;
+              card.style.setProperty('--rotX', `${rotX}deg`);
+              card.style.setProperty('--rotY', `${rotY}deg`);
+              card.style.transform = `perspective(1200px) rotateX(${rotX}deg) rotateY(${rotY}deg) scale3d(1.04,1.04,1.04)`;
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.transform = '';
+            }}
+          >
+            <div className="project-title-row"><h3>{project.title}</h3><div className="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label={`Source for ${project.title}`}><GitBranch /></a><a href="#projects" aria-label={`Details for ${project.title}`}><ExternalLink /></a></div></div>
+            <p>{project.description}</p>
+            <div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+          </article>
+        ))}
       </div>
     </section>
   );
