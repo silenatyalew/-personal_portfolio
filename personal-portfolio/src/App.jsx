@@ -3,7 +3,7 @@ import Navbar from "./Component/Navbar.jsx";
 import HeroScene from "./Component/HeroScene.jsx";
 import ProjectScene from "./Component/ProjectScene.jsx";
 import SkillsScene from "./Component/SkillsScene.jsx";
-import ContactScene from './Component/ContactScene';
+
 import { ArrowUpRight, ExternalLink, FileText, GitBranch, Mail } from "lucide-react";
 import "./App.css";
 import "./Component/HeroScene.css";
@@ -61,7 +61,7 @@ const projects = [
   {
     number: "02",
     style: "mobile",
-    title: "Android Application",
+    title: "Library Management System",
     description: "An Android application project focused on building useful mobile experiences with Kotlin and Android Studio.",
     tags: ["Kotlin", "Android Studio"],
   },
@@ -168,7 +168,6 @@ function Contact() {
 
   return (
     <section className="contact-section" id="contact">
-      <div className="hero-canvas-wrap"><ContactScene /></div>
       <h2>Get In Touch</h2>
       <p className="contact-description">Whether you want to discuss a project, share an idea, or connect about technology, feel free to reach out.</p>
 
