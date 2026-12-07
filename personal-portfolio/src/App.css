@@ -201,7 +201,7 @@ body { background: var(--page); color: var(--ink); }
 /* --- Project art area --- */
 .project-art {
   position: relative;
-  min-height: 280px;
+  min-height: 320px;
   overflow: hidden;
   border-radius: 10px;
   background: var(--card-hover);
@@ -267,4 +267,44 @@ body { background: var(--page); color: var(--ink); }
   .projects-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* --- Task 3: Floating label animation on project cards --- */
+.project-art-number,
+.project-art-caption {
+  transition: opacity 300ms ease, transform 300ms ease;
+  opacity: 0.6;
+}
+.project-card:hover .project-art-number,
+.project-card:hover .project-art-caption {
+  opacity: 1;
+  transform: translateY(-3px);
+}
+
+/* --- Task 6: Contact section CSS --- */
+.contact-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-section .section-shell {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-panel {
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+.contact-panel:hover {
+  transform: translateY(-6px) perspective(800px) rotateX(1deg);
+  box-shadow: 0 24px 80px rgba(99,102,241,0.2), 0 8px 32px rgba(139,92,246,0.15);
+}
+
+@keyframes input-glow {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(139,92,246,0.12); }
+  50%       { box-shadow: 0 0 0 5px rgba(139,92,246,0.22); }
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  animation: input-glow 2s ease infinite;
 }

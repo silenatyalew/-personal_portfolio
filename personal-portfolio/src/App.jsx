@@ -3,6 +3,7 @@ import Navbar from "./Component/Navbar.jsx";
 import HeroScene from "./Component/HeroScene.jsx";
 import ProjectScene from "./Component/ProjectScene.jsx";
 import SkillsScene from "./Component/SkillsScene.jsx";
+import ContactScene from './Component/ContactScene';
 import { ArrowUpRight, ExternalLink, FileText, GitBranch, Mail } from "lucide-react";
 import "./App.css";
 import "./Component/HeroScene.css";
@@ -139,7 +140,7 @@ function Projects() {
             <div className="project-art">
               <span className="project-art-number">{project.number}</span>
               <div style={{ position: 'absolute', inset: 0, zIndex: 0 }}>
-                <ProjectScene projectStyle={project.style} isHovered={hoveredProject === project.number} />
+                <ProjectScene style={project.style} isHovered={hoveredProject === project.number} />
               </div>
               <span className="project-art-caption">A STUDY IN MAKING</span>
             </div>
@@ -167,6 +168,7 @@ function Contact() {
 
   return (
     <section className="contact-section" id="contact">
+      <div className="hero-canvas-wrap"><ContactScene /></div>
       <h2>Get In Touch</h2>
       <p className="contact-description">Whether you want to discuss a project, share an idea, or connect about technology, feel free to reach out.</p>
 
