@@ -43,7 +43,7 @@ export default function ProjectScene({ projectStyle = "portfolio", isHovered = f
     <Canvas
       camera={{ position: [0, 0, 3.5], fov: 50 }}
       gl={{ alpha: true }}
-      style={{ width: "100%", height: "100%", display: "block" }}
+      style={{ width: "100%", height: "100%", display: "block", pointerEvents: "none" }}
     >
       <ambientLight intensity={0.5} />
       <pointLight position={[2, 2, 2]} intensity={1.5} color="#a78bfa" />
