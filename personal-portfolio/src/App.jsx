@@ -1,6 +1,11 @@
+import { useState } from "react";
 import Navbar from "./Component/Navbar.jsx";
+import HeroScene from "./Component/HeroScene.jsx";
+import ProjectScene from "./Component/ProjectScene.jsx";
+import SkillsScene from "./Component/SkillsScene.jsx";
 import { ArrowUpRight, ExternalLink, FileText, GitBranch, Mail } from "lucide-react";
 import "./App.css";
+import "./Component/HeroScene.css";
 
 const contactEmail = "silenatyalew@gmail.com";
 
@@ -46,11 +51,15 @@ function SkillLogo({ type }) {
 }
 const projects = [
   {
+    number: "01",
+    style: "news",
     title: "DailyNews Website",
     description: "A news website designed to help users explore news from Ethiopia and around the world, with categories, search, and authentication features.",
     tags: ["React", "CSS", "API"],
   },
   {
+    number: "02",
+    style: "mobile",
     title: "Android Application",
     description: "An Android application project focused on building useful mobile experiences with Kotlin and Android Studio.",
     tags: ["Kotlin", "Android Studio"],
@@ -59,8 +68,9 @@ const projects = [
 
 function Hero() {
   return (
-    <section className="hero section-container" id="home">
-      <div className="hero-copy">
+    <section className="hero section-container" id="home" style={{ position: "relative", overflow: "hidden", isolation: "isolate" }}>
+      <div className="hero-canvas-wrap"><HeroScene /></div>
+      <div className="hero-copy" style={{ position: "relative", zIndex: 1 }}>
         <p className="hero-kicker">HELLO, WORLD! I'M</p>
         <h1>Silenat<br />Yalew.</h1>
         <h2>Developer &amp;<br />Creative Problem Solver</h2>
@@ -74,16 +84,17 @@ function Hero() {
           <a className="social-link" href={gmailComposeUrl()} aria-label="Email"><Mail /></a>
         </div>
       </div>
-      <div className="hero-photo-frame"><img src="/profile.jpg" alt="Portrait of Silenat Yalew" /></div>
+      <div className="hero-photo-frame" style={{ position: "relative", zIndex: 1 }}><img src="/profile.jpg" alt="Portrait of Silenat Yalew" /></div>
     </section>
   );
 }
 
 function Skills() {
   return (
-    <section className="section section-container" id="skills">
-      <div className="section-heading"><h2>My Technical Stack</h2><span className="heading-rule" /></div>
-      <div className="skills-grid">
+    <section className="section section-container skills-section" id="skills">
+      <div className="hero-canvas-wrap"><SkillsScene /></div>
+      <div className="section-heading" style={{ position: "relative", zIndex: 1 }}><h2>My Technical Stack</h2><span className="heading-rule" /></div>
+      <div className="skills-grid" style={{ position: "relative", zIndex: 1 }}>
         {skills.map((skill) => <article className="skill-card" key={skill.name}>
           <span className={`skill-mark skill-mark-${skill.logo}`} aria-hidden="true"><SkillLogo type={skill.logo} /></span>
           <h3>{skill.name}</h3>
@@ -94,6 +105,8 @@ function Skills() {
 }
 
 function Projects() {
+  const [hoveredProject, setHoveredProject] = useState(null);
+
   return (
     <section className="section section-container" id="projects">
       <div className="section-heading">
@@ -106,6 +119,11 @@ function Projects() {
           <article
             className="project-card"
             key={project.title}
+            onMouseEnter={() => setHoveredProject(project.number)}
+            onMouseLeave={(e) => {
+              setHoveredProject(null);
+              e.currentTarget.style.transform = '';
+            }}
             onMouseMove={(e) => {
               const card = e.currentTarget;
               const rect = card.getBoundingClientRect();
@@ -117,10 +135,14 @@ function Projects() {
               card.style.setProperty('--rotY', `${rotY}deg`);
               card.style.transform = `perspective(1200px) rotateX(${rotX}deg) rotateY(${rotY}deg) scale3d(1.04,1.04,1.04)`;
             }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = '';
-            }}
           >
+            <div className="project-art">
+              <span className="project-art-number">{project.number}</span>
+              <div style={{ position: 'absolute', inset: 0, zIndex: 0 }}>
+                <ProjectScene projectStyle={project.style} isHovered={hoveredProject === project.number} />
+              </div>
+              <span className="project-art-caption">A STUDY IN MAKING</span>
+            </div>
             <div className="project-title-row"><h3>{project.title}</h3><div className="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label={`Source for ${project.title}`}><GitBranch /></a><a href="#projects" aria-label={`Details for ${project.title}`}><ExternalLink /></a></div></div>
             <p>{project.description}</p>
             <div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>

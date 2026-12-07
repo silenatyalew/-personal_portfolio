@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
+import LogoScene from "./LogoScene.jsx";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -16,6 +17,7 @@ function Navbar() {
     <header className="navbar">
       <nav className="navbar-inner section-container">
         <a className="navbar-logo" href="#home" onClick={closeMenu}>
+          <LogoScene />
           <span className="logo-mark">S</span>
           <span>
             Silenat<span className="logo-period">.</span>
