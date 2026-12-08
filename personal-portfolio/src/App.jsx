@@ -64,6 +64,8 @@ const projects = [
     title: "Library Management System",
     description: "An Android application project focused on building useful mobile experiences with Kotlin and Android Studio.",
     tags: ["Kotlin", "Android Studio"],
+    status: "in-progress",
+    progress: 45,
   },
 ];
 
@@ -146,7 +148,23 @@ function Projects() {
             </div>
             <div className="project-title-row"><h3>{project.title}</h3><div className="project-links"><a href="https://github.com/" target="_blank" rel="noreferrer" aria-label={`Source for ${project.title}`}><GitBranch /></a><a href="#projects" aria-label={`Details for ${project.title}`}><ExternalLink /></a></div></div>
             <p>{project.description}</p>
-            <div className="project-tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+            <div className="project-tags">
+              {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
+              {project.status === "in-progress" && (
+                <span className="tag-in-progress">🚧 In Progress</span>
+              )}
+            </div>
+            {project.status === "in-progress" && (
+              <div className="project-progress">
+                <div className="project-progress-header">
+                  <span>Progress</span>
+                  <span>{project.progress}%</span>
+                </div>
+                <div className="project-progress-track" role="progressbar" aria-valuenow={project.progress} aria-valuemin="0" aria-valuemax="100">
+                  <div className="project-progress-fill" style={{ width: `${project.progress}%` }} />
+                </div>
+              </div>
+            )}
           </article>
         ))}
       </div>

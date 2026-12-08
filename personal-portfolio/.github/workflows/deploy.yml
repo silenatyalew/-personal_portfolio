@@ -1,0 +1,70 @@
+name: CI / Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Only one deployment runs at a time; cancel any in-progress run
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # ── CI: lint + build ─────────────────────────────────────────
+  ci:
+    name: Lint & Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: personal-portfolio/package-lock.json
+
+      - name: Install dependencies
+        working-directory: personal-portfolio
+        run: npm ci
+
+      - name: Lint
+        working-directory: personal-portfolio
+        run: npm run lint
+
+      - name: Build
+        working-directory: personal-portfolio
+        run: npm run build
+
+      - name: Upload build artifact
+        # Only upload on pushes to main (not PRs) so the deploy job can use it
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: personal-portfolio/dist
+
+  # ── Deploy to GitHub Pages ────────────────────────────────────
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: ci
+    # Only deploy on pushes to main, not on pull requests
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+
+    steps:
+      - name: Deploy
+        id: deploy
+        uses: actions/deploy-pages@v4

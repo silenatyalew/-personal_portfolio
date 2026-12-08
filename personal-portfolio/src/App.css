@@ -1,5 +1,80 @@
 :root { --page: #0a192f; --card: #112240; --card-hover: #142b4c; --ink: #ccd6f6; --muted: #8892b0; --cyan: #00d9f5; }
 body { background: var(--page); color: var(--ink); }
+.tag-in-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 20px;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  background: rgba(251, 191, 36, 0.08);
+  color: #fbbf24;
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  animation: in-progress-pulse 2s ease infinite;
+}
+@keyframes in-progress-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+
+.project-progress {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(130, 100, 255, 0.12);
+}
+
+.project-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  color: var(--text-tertiary);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-progress-header span:last-child {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.project-progress-track {
+  height: 6px;
+  border-radius: 99px;
+  background: rgba(130, 100, 255, 0.12);
+  overflow: hidden;
+}
+
+.project-progress-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #8b5cf6, #fbbf24);
+  position: relative;
+  animation: progress-load 1.2s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+@keyframes progress-load {
+  from { width: 0% !important; }
+}
+
+.project-progress-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: progress-shimmer 2s linear infinite;
+}
+
+@keyframes progress-shimmer {
+  from { background-position: -200% 0; }
+  to   { background-position: 200% 0; }
+}
 .section-container { width: min(1320px, calc(100% - 64px)); margin-inline: auto; }
 .navbar { position: sticky; top: 0; z-index: 20; background: rgba(10,25,47,.94); backdrop-filter: blur(14px); }
 .navbar-inner { min-height: 82px; }
