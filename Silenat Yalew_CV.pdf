@@ -1,0 +1,651 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Silenat Yalew \055 CV)
+/Author (Silenat Yalew)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 12 0 R 13 0 R 14 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Length 9396
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.078431 .129412 .239216 rg
+n 0 0 190 841.8898 re f*
+.054902 .647059 .643137 rg
+n 190 835.8898 405.2756 6 re f*
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 802.3563 Tm (CONTACT) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 789.6079 Tm (Debre Markos, Ethiopia) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 774.7079 Tm (\(+251\) 905 575 040) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 759.8079 Tm (silenatyalew@gmail.com) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 744.9079 Tm (Born 04 December 2004) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 719.2563 Tm (TECHNICAL SKILLS) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 704.5079 Tm (Frontend) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 693.5079 Tm (HTML5, CSS3, JavaScript \(ES6+\), React) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 682.1079 Tm (18, Tailwind CSS, Responsive Design) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 666.7079 Tm (Backend) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 655.7079 Tm (Node.js, Express.js, PHP, Python, REST) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 644.3079 Tm (APIs, Auth & Authorization) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 629.7079 Tm (Databases) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 618.7079 Tm (MySQL, PostgreSQL, MongoDB Atlas,) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 607.3079 Tm (Aiven, DBeaver) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 591.1079 Tm (DevOps) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 580.1079 Tm (Docker, Render, Vercel, Netlify) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 564.7079 Tm (Tools) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 553.7079 Tm (Git / GitHub, Postman, Android Studio) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 538.3079 Tm (Mobile \(Basic\)) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 527.3079 Tm (Android, Room Database) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 501.6563 Tm (LANGUAGES) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 488.9079 Tm (Amharic - Native) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 477.5079 Tm (English - Professional) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 451.8563 Tm (SOFT SKILLS) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 439.1079 Tm (Problem Solving) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 427.7079 Tm (Communication) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 416.3079 Tm (Teamwork) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 404.9079 Tm (Time Management) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 393.5079 Tm (Adaptability) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 367.8563 Tm (INTERESTS) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 355.1079 Tm (Reading, Exercising, Music) Tj T* ET
+BT /F2 27 Tf 32.4 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 787.8788 Tm (SILENAT YALEW) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 769.8668 Tm (FULL-STACK WEB DEVELOPER) Tj T* ET
+BT /F1 8.8 Tf 10.56 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 755.9114 Tm (Software Engineering Student | Debre Markos University) Tj T* ET
+.796078 .835294 .882353 RG
+.8 w
+n 218 745.8898 m 567.3 745.8898 l S
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 733.3633 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 729.0898 m 567.3 729.0898 l S
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 716.0528 Tm (Intermediate Full-Stack Web Developer with hands-on experience building and) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 703.4528 Tm (deploying modern web applications. Skilled in React on the frontend and) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 690.8528 Tm (Node.js/Express, PHP and Python on the backend, with solid knowledge of RESTful) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 678.2528 Tm (APIs, authentication, database design and cloud deployment. Completed a professional) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 665.6528 Tm (internship and has delivered live, production-hosted projects. Motivated, quick to learn) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 653.0528 Tm (and a dependable team player.) Tj T* ET
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 627.9633 Tm (PROJECTS) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 623.6898 m 567.3 623.6898 l S
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 609.9770 Tm (DailyNews) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 598.8079 Tm (React 18, Node.js, Express.js, MongoDB Atlas, Tailwind CSS) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 587.4079 Tm (github.com/silenatyalew/daily_news) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 573.7598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 574.6298 Tm (Built a full-stack news web application where readers can browse and read the latest) Tj T* ET
+BT 1 0 0 1 228 561.6298 Tm (stories by category.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 547.7598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 548.6298 Tm (Developed REST APIs with Node.js and Express.js, with secure authentication and) Tj T* ET
+BT 1 0 0 1 228 535.6298 Tm (an admin area for publishing and managing articles.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 521.7598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 522.6298 Tm (Designed a responsive interface with React 18 and Tailwind CSS that works across) Tj T* ET
+BT 1 0 0 1 228 509.6298 Tm (desktop and mobile.) Tj T* ET
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 491.8770 Tm (Chat App) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 480.7079 Tm (React 18, Node.js, Express.js, MongoDB Atlas, WebSockets) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 467.0598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 467.9298 Tm (Built a real-time chat application where users sign up, log in and exchange messages) Tj T* ET
+BT 1 0 0 1 228 454.9298 Tm (instantly.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 441.0598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 441.9298 Tm (Implemented secure authentication and REST APIs with Node.js and Express.js, and) Tj T* ET
+BT 1 0 0 1 228 428.9298 Tm (stored users and messages in MongoDB Atlas.) Tj T* ET
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 411.1770 Tm (Library Management System \(Mobile App\)) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 400.0079 Tm (Android, Room Database, Android Studio) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 388.6079 Tm (github.com/silenatyalew/Library-Management-System) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 374.9598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 375.8298 Tm (Developing an Android app that digitizes library operations, including managing) Tj T* ET
+BT 1 0 0 1 228 362.8298 Tm (books, members and borrowing records.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 348.9598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 349.8298 Tm (Stored data on the device with Room Database so the app keeps working offline.) Tj T* ET
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 324.9633 Tm (EDUCATION) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 320.6898 m 567.3 320.6898 l S
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 307.0770 Tm (Bachelor of Science in Software Engineering) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 295.9079 Tm (Debre Markos University, Ethiopia | Sep 2023 - Jun 2028 \(Expected\)) Tj T* ET
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 271.6633 Tm (ACHIEVEMENTS) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 267.3898 m 567.3 267.3898 l S
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 254.4598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 255.3298 Tm (Developed and deployed multiple full-stack applications on live cloud platforms.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 240.6598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 241.5298 Tm (Applied database modeling and design for efficient data management.) Tj T* ET
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 218 585.4079 349.4637 595.7079 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057silenatyalew\057daily\137news)
+>>
+/P 4 0 R
+>>
+endobj
+10 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 218 386.6079 415.4155 396.9079 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057silenatyalew\057Library\055Management\055System)
+>>
+/P 4 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 9519
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.078431 .129412 .239216 rg
+n 0 0 190 841.8898 re f*
+.054902 .647059 .643137 rg
+n 190 835.8898 405.2756 6 re f*
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 802.3563 Tm (CONTACT) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 789.6079 Tm (Debre Markos, Ethiopia) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 774.7079 Tm (\(+251\) 905 575 040) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 759.8079 Tm (silenatyalew@gmail.com) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 744.9079 Tm (Born 04 December 2004) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 719.2563 Tm (TECHNICAL SKILLS) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 704.5079 Tm (Frontend) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 693.5079 Tm (HTML5, CSS3, JavaScript \(ES6+\), React) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 682.1079 Tm (18, Tailwind CSS, Responsive Design) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 666.7079 Tm (Backend) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 655.7079 Tm (Node.js, Express.js, PHP, Python, REST) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 644.3079 Tm (APIs, Auth & Authorization) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 629.7079 Tm (Databases) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 618.7079 Tm (MySQL, PostgreSQL, MongoDB Atlas,) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 607.3079 Tm (Aiven, DBeaver) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 591.1079 Tm (DevOps) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 580.1079 Tm (Docker, Render, Vercel, Netlify) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 564.7079 Tm (Tools) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 553.7079 Tm (Git / GitHub, Postman, Android Studio) Tj T* ET
+BT /F2 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 20 538.3079 Tm (Mobile \(Basic\)) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 527.3079 Tm (Android, Room Database) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 501.6563 Tm (LANGUAGES) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 488.9079 Tm (Amharic - Native) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 477.5079 Tm (English - Professional) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 451.8563 Tm (SOFT SKILLS) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 439.1079 Tm (Problem Solving) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 427.7079 Tm (Communication) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 416.3079 Tm (Teamwork) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 404.9079 Tm (Time Management) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 393.5079 Tm (Adaptability) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 20 367.8563 Tm (INTERESTS) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.796078 .835294 .882353 rg
+BT 1 0 0 1 20 355.1079 Tm (Reading, Exercising, Music) Tj T* ET
+BT /F2 27 Tf 32.4 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 787.8788 Tm (SILENAT YALEW) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 769.8668 Tm (FULL-STACK WEB DEVELOPER) Tj T* ET
+BT /F1 8.8 Tf 10.56 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 755.9114 Tm (Software Engineering Student | Debre Markos University) Tj T* ET
+.796078 .835294 .882353 RG
+.8 w
+n 218 745.8898 m 567.3 745.8898 l S
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 733.3633 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 729.0898 m 567.3 729.0898 l S
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 716.0528 Tm (Intermediate Full-Stack Web Developer with hands-on experience building and) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 703.4528 Tm (deploying modern web applications. Skilled in React on the frontend and) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 690.8528 Tm (Node.js/Express, PHP and Python on the backend, with solid knowledge of RESTful) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 678.2528 Tm (APIs, authentication, database design and cloud deployment. Completed a professional) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 665.6528 Tm (internship and has delivered live, production-hosted projects. Motivated, quick to learn) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 653.0528 Tm (and a dependable team player.) Tj T* ET
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 627.9633 Tm (PROJECTS) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 623.6898 m 567.3 623.6898 l S
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 609.9770 Tm (DailyNews) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 598.8079 Tm (React 18, Node.js, Express.js, MongoDB Atlas, Tailwind CSS) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 587.4079 Tm (github.com/silenatyalew/daily_news) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 573.7598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 574.6298 Tm (Built a full-stack news web application where readers can browse and read the latest) Tj T* ET
+BT 1 0 0 1 228 561.6298 Tm (stories by category.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 547.7598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 548.6298 Tm (Developed REST APIs with Node.js and Express.js, with secure authentication and) Tj T* ET
+BT 1 0 0 1 228 535.6298 Tm (an admin area for publishing and managing articles.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 521.7598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 522.6298 Tm (Designed a responsive interface with React 18 and Tailwind CSS that works across) Tj T* ET
+BT 1 0 0 1 228 509.6298 Tm (desktop and mobile.) Tj T* ET
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 491.8770 Tm (Chat App) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 480.7079 Tm (React 18, Node.js, Express.js, MongoDB Atlas, WebSockets) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 469.3079 Tm (github.com/silenatyalew/Chat-app) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 455.6598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 456.5298 Tm (Built a real-time chat application where users sign up, log in and exchange messages) Tj T* ET
+BT 1 0 0 1 228 443.5298 Tm (instantly.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 429.6598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 430.5298 Tm (Implemented secure authentication and REST APIs with Node.js and Express.js, and) Tj T* ET
+BT 1 0 0 1 228 417.5298 Tm (stored users and messages in MongoDB Atlas.) Tj T* ET
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 399.7770 Tm (Library Management System \(Mobile App\)) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 388.6079 Tm (Android, Room Database, Android Studio) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.054902 .647059 .643137 rg
+BT 1 0 0 1 218 377.2079 Tm (github.com/silenatyalew/Library-Management-System) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 363.5598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 364.4298 Tm (Developing an Android app that digitizes library operations, including managing) Tj T* ET
+BT 1 0 0 1 228 351.4298 Tm (books, members and borrowing records.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 337.5598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 338.4298 Tm (Stored data on the device with Room Database so the app keeps working offline.) Tj T* ET
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 313.5633 Tm (EDUCATION) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 309.2898 m 567.3 309.2898 l S
+BT /F2 9.6 Tf 11.52 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 295.6770 Tm (Bachelor of Science in Software Engineering) Tj T* ET
+BT /F1 8.3 Tf 9.96 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 218 284.5079 Tm (Debre Markos University, Ethiopia | Sep 2023 - Jun 2028 \(Expected\)) Tj T* ET
+BT /F2 10.5 Tf 12.6 TL ET
+.078431 .129412 .239216 rg
+BT 1 0 0 1 218 260.2633 Tm (ACHIEVEMENTS) Tj T* ET
+.054902 .647059 .643137 RG
+.8 w
+n 218 255.9898 m 567.3 255.9898 l S
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 243.0598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 243.9298 Tm (Developed and deployed multiple full-stack applications on live cloud platforms.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.121569 .160784 .215686 rg
+BT 1 0 0 1 218 229.2598 Tm (\177) Tj T* ET
+BT /F1 8.9 Tf 10.68 TL ET
+BT 1 0 0 1 228 230.1298 Tm (Applied database modeling and design for efficient data management.) Tj T* ET
+ 
+
+endstream
+endobj
+12 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 218 585.4079 349.4637 595.7079 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057silenatyalew\057daily\137news)
+>>
+/P 4 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 218 375.2079 415.4155 385.5079 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057silenatyalew\057Library\055Management\055System)
+>>
+/P 4 0 R
+>>
+endobj
+14 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 218 467.3079 342.5498 477.6079 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057silenatyalew\057Chat\055app)
+>>
+/P 4 0 R
+>>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000109 00000 n 
+0000000168 00000 n 
+0000000217 00000 n 
+0000000450 00000 n 
+0000009898 00000 n 
+0000009939 00000 n 
+0000010046 00000 n 
+0000010158 00000 n 
+0000010377 00000 n 
+0000010615 00000 n 
+0000020187 00000 n 
+0000020407 00000 n 
+0000020645 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+20863
+%%EOF

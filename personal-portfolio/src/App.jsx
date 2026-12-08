@@ -3,6 +3,7 @@ import Navbar from "./Component/Navbar.jsx";
 import HeroScene from "./Component/HeroScene.jsx";
 import ProjectScene from "./Component/ProjectScene.jsx";
 import SkillsScene from "./Component/SkillsScene.jsx";
+import profilePhoto from "./assets/photo_3.jpg";
 
 import { ArrowUpRight, ExternalLink, FileText, GitBranch, Mail } from "lucide-react";
 import "./App.css";
@@ -87,7 +88,7 @@ function Hero() {
           <a className="social-link" href={gmailComposeUrl()} aria-label="Email"><Mail /></a>
         </div>
       </div>
-      <div className="hero-photo-frame" style={{ position: "relative", zIndex: 1 }}><img src="/profile.jpg" alt="Portrait of Silenat Yalew" /></div>
+      <div className="hero-photo-frame" style={{ position: "relative", zIndex: 1 }}><img src={profilePhoto} alt="Portrait of Silenat Yalew" /></div>
     </section>
   );
 }
@@ -201,7 +202,7 @@ function Contact() {
       </form>
       <div className="contact-actions">
         <a className="outline-button" href={gmailComposeUrl()}><Mail size={19} /> Say Hello</a>
-        <a className="outline-button" href="/Silenat-Yalew-CV.pdf" download><FileText size={19} /> Download CV</a>
+        <a className="outline-button" href={`${import.meta.env.BASE_URL}Silenat-Yalew-CV.pdf`} download="Silenat-Yalew-CV.pdf"><FileText size={19} /> Download CV</a>
       </div>
       <div className="contact-socials" aria-label="Social media links">
         <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><GithubIcon /></a>

@@ -96,8 +96,72 @@ body { background: var(--page); color: var(--ink); }
 .social-link:hover { color: var(--cyan); transform: translateY(-2px); }
 .social-link svg { width: 27px; height: 27px; }
 .linkedin-mark { width: 25px; height: 25px; border: 2px solid currentColor; border-radius: 5px; font-weight: 700; line-height: 22px; text-align: center; }
-.hero-photo-frame { width: min(100%, 510px); aspect-ratio: 1; justify-self: center; overflow: hidden; padding: 11px; border: 3px solid var(--cyan); border-radius: 50%; box-shadow: 0 0 40px #00d9f51a; }
-.hero-photo-frame img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 35%; }
+.hero-photo-frame {
+  width: min(100%, 510px);
+  aspect-ratio: 1;
+  justify-self: center;
+  overflow: visible;
+  padding: 11px;
+  border: 3px solid var(--cyan);
+  border-radius: 50%;
+  box-shadow: 0 0 40px #00d9f51a;
+  position: relative;
+  animation: photo-float 5s ease-in-out infinite alternate;
+}
+
+/* Rotating ring 1 */
+.hero-photo-frame::before {
+  content: '';
+  position: absolute;
+  inset: -18px;
+  border-radius: 50%;
+  border: 2px dashed rgba(139, 92, 246, 0.4);
+  animation: ring-spin 10s linear infinite;
+  pointer-events: none;
+}
+
+/* Rotating ring 2 */
+.hero-photo-frame::after {
+  content: '';
+  position: absolute;
+  inset: -34px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(59, 130, 246, 0.25);
+  animation: ring-spin 18s linear infinite reverse;
+  pointer-events: none;
+}
+
+@keyframes photo-float {
+  from { transform: translateY(0px); }
+  to   { transform: translateY(-18px); }
+}
+
+@keyframes ring-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* Glow pulse behind the photo */
+.hero-photo-frame img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
+  transition: transform 400ms ease, box-shadow 400ms ease;
+  box-shadow: 0 0 0 0 rgba(139, 92, 246, 0);
+  animation: photo-glow 4s ease-in-out infinite alternate;
+}
+
+@keyframes photo-glow {
+  from { box-shadow: 0 0 20px rgba(139, 92, 246, 0.2), 0 0 60px rgba(59, 130, 246, 0.1); }
+  to   { box-shadow: 0 0 40px rgba(139, 92, 246, 0.45), 0 0 90px rgba(59, 130, 246, 0.2); }
+}
+
+.hero-photo-frame:hover img {
+  transform: scale(1.04);
+}
 .section { padding-block: 85px 105px; }
 .section-heading { display: grid; justify-items: center; gap: 19px; margin-bottom: 68px; text-align: center; }
 .section-heading h2 { color: var(--ink); font-size: clamp(2.5rem, 4vw, 3.6rem); line-height: 1.15; letter-spacing: -.025em; }
